@@ -1,0 +1,3 @@
+Artist:		CryHam
+License:	CC-BY 4.0
+Date:		07/12/2026
